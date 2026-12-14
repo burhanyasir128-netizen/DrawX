@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "TraceDraw",
-  "short_name": "TraceDraw",
+  "name": "DrawX",
+  "short_name": "DrawX",
   "description": "Open-source vector editor that opens .cdr files, written in Rust and running in the browser.",
   "start_url": "./",
   "scope": "./",
